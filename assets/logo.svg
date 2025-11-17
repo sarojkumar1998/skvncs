@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="40" viewBox="0 0 120 40">
+  <rect width="120" height="40" rx="10" fill="#fff" />
+  <text x="12" y="26" font-family="Inter, Arial" font-size="18" fill="#ff7ab6">cute</text>
+  <text x="62" y="26" font-family="Inter, Arial" font-size="18" fill="#6b6b7a">demo</text>
+</svg>
